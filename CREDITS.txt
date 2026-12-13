@@ -1,0 +1,53 @@
+漫步丛林 · 录音与美术来源
+
+雨落在树叶上  |  rain.ogg、leaves.ogg
+Gravity Sound — Rain on leaves (Gravity Sound).wav
+https://commons.wikimedia.org/wiki/File:Rain_on_leaves_(Gravity_Sound).wav
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+节选、滤波、调整动态与音量、交叉淡化、Vorbis 编码。局部叶面滴水取其中一个声道。
+
+溪流  |  brook.ogg
+TwoWings — Brook sound.ogg
+https://commons.wikimedia.org/wiki/File:Brook_sound.ogg
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+合并为单声道、滤波、调整动态与音量、交叉淡化、Vorbis 编码。
+
+林间鸟虫声  |  birds.ogg
+Amada44 — Sound of the jungle in Thailand.flac
+https://commons.wikimedia.org/wiki/File:Sound_of_the_jungle_in_Thailand.flac
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0/
+节选、滤波、调整动态与音量、交叉淡化、Vorbis 编码。
+改编后的独立音轨 birds.ogg 沿用 CC BY-SA 3.0 许可。
+The adapted birds.ogg track is also licensed under CC BY-SA 3.0.
+
+栈道脚步  |  step0.wav、step1.wav
+本项目通过衰减振荡和滤波噪声合成。
+
+环境光与材质贴图  |  Poly Haven
+CC0  https://polyhaven.com/license
+https://polyhaven.com/a/rainforest_trail
+https://polyhaven.com/a/weathered_brown_planks
+https://polyhaven.com/a/forest_leaves_02
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/fern_02
+https://polyhaven.com/a/calathea_orbifolia_01
+https://polyhaven.com/a/anthurium_botany_01
+https://polyhaven.com/a/island_tree_01
+
+本项目使用 Blender 建模，溪床、雨圈和水面法线由程序生成。树皮底色、部分枝叶和附生植物图集与应用图标使用 AI 生成。远处林冠与环境光来自 Rainforest Trail 全景。
+
+Unity 2.1 补充素材
+Poly Haven  ·  CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/rock_moss_set_02   溪石的几何、底色与法线
+https://polyhaven.com/a/root_cluster_02   林下盘根的几何、底色与法线
+https://polyhaven.com/a/tree_bark_03      树皮底色与法线
+在 Blender 中减面、重新布置、烘焙光照。应用内的动态反射、雨纹和雾由 Unity 自定义着色器计算。
+
+有声预览 · 漫步丛林-Unity.mp4
+视频为 PICO 模拟器中的 2.1 应用画面。按此次行走的实际触发时刻和声源位置，用上述录音和脚步重混为立体声，AAC 编码。预览视频含混音以 CC BY-SA 3.0 发布。
+https://creativecommons.org/licenses/by-sa/3.0/
+
+PICO Vibe Lab · V2.1.0
+详情图和海报来自《漫步丛林》2.1.0 在 PICO 模拟器中的运行画面。海报另加中英文标题。
+详情页预览 demo.mp4 由上述 2.1 视频取 16:9 横幅画面，转码为 1080p。音画作品沿用 CC BY-SA 3.0。
+https://creativecommons.org/licenses/by-sa/3.0/

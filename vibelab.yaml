@@ -1,0 +1,50 @@
+app:
+  id: "7718634263339352079"
+  name: 漫步丛林
+  slogan: 沿着雨林里的木栈道慢慢走，在桥上停一下，听雨点落进溪水。
+  description: |-
+    雨声先从头顶的树叶间传来。沿着木栈道往前走，脚下响起轻轻的木板声。转过弯，水声从一旁靠近。站在桥上低头看，雨点在溪石之间晕开一圈圈涟漪。
+
+    这是一段可以反复走的 VR 雨林小径。没有计时和任务，想走多远、在哪儿停下，都由你决定。戴上耳机，试着闭上眼，听听溪水在哪一侧。
+
+    **怎么漫步**
+    - 进入时先停在林间入口。扣一下任一手柄的扳机开始慢行，再扣一下停下。
+    - 开启手部追踪后，也可以用拇指和食指轻捏一次来启停。
+    - 想自己控制步速，可以前后推左摇杆。全程可坐着体验，无需在房间里走动。
+
+    画面为 Unity 实时渲染。雨声、溪流和鸟虫声来自实地录音。详情视频使用应用内画面，声音由同一组素材混制。
+
+    [录音、美术与视频署名](https://github.com/boenfu/rainforest-walk-pico/blob/main/CREDITS.txt)
+  tags:
+    - vibelab_server_vibe_app_tag_media_entertainment
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+    - assets/detail-5.jpg
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.jpg
+version:
+  name: V2.1.0
+  notes: |-
+    首次在 Vibe Lab 发布。
+    - 沿林间栈道连续漫步，可随时停下，也可用左摇杆前后移动。
+    - 桥下的浅溪随雨滴泛起涟漪，远近水声随位置变化。
+    - 支持手柄和手势启停，坐着或站着都能体验。
+  contact_email: ""
+  review_notes: ""
+build:
+  repo_url: https://github.com/boenfu/rainforest-walk-pico
+  repo_visibility: public
+  tech_stack: unity
+  ai_tool: Codex CLI
+  ai_model: GPT-6
+  features:
+    - hand_tracking
+    - controller_support
+  teammates: []
