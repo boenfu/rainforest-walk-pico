@@ -43,11 +43,19 @@ https://polyhaven.com/a/root_cluster_02   林下盘根的几何、底色与法�
 https://polyhaven.com/a/tree_bark_03      树皮底色与法线
 在 Blender 中减面、重新布置、烘焙光照。应用内的动态反射、雨纹和雾由 Unity 自定义着色器计算。
 
-有声预览 · 漫步丛林-Unity.mp4
-视频为 PICO 模拟器中的 2.1 应用画面。按此次行走的实际触发时刻和声源位置，用上述录音和脚步重混为立体声，AAC 编码。预览视频含混音以 CC BY-SA 3.0 发布。
-https://creativecommons.org/licenses/by-sa/3.0/
+Unity 2.3.0 林间泥径
+Mud Forest，eye-candy.xyz / Poly Haven，CC0 1.0
+https://polyhaven.com/a/mud_forest
+采用泥土漫反射、法线与高度贴图。路基、树根、植被布置和积水范围由 Blender 建模生成。
+mud0.wav、mud1.wav 使用原脚步及上列 TwoWings 溪声和 Gravity Sound 叶面雨声，经选段、变速、滤波和混合制作，分别沿用原录音署名。
 
-PICO Vibe Lab · V2.1.0
-详情图和海报来自《漫步丛林》2.1.0 在 PICO 模拟器中的运行画面。海报另加中英文标题。
-详情页预览 demo.mp4 由上述 2.1 视频取 16:9 横幅画面，转码为 1080p。音画作品沿用 CC BY-SA 3.0。
+Unity 2.4.0 新林段环境声
+岩壁小瀑  |  cascade.ogg
+由上列 Gravity Sound 叶面雨声（CC BY 4.0）与 TwoWings 溪声（CC BY 3.0）分层混合，经过变速、分频、岩壁回声模拟、动态调整、交叉淡化与 Vorbis 编码。
+树冠滴雨  |  canopy.ogg
+取自上列 Gravity Sound 叶面雨声（CC BY 4.0），选取另一段近距离落滴，经变速、滤波、交叉淡化与 Vorbis 编码。
+
+PICO Vibe Lab · V2.4.0
+海报、详情图和视频画面取自《漫步丛林》2.4.0 的 PICO 模拟器运行画面。海报另加中英文标题，视频封面截自本次录屏。
+详情页预览 demo.mp4 取自《穿过倒木去看瀑布》，裁为 16:9 横幅并转码至 1080p。声音使用上列应用内素材重新混制。含混音的预览视频以 CC BY-SA 3.0 发布。
 https://creativecommons.org/licenses/by-sa/3.0/
